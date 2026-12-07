@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #102D91;
+  --primary-hover: #0B216E;
+  --red: #F00016;
+  --pink: #C00072;
+  --purple: #650080;
+  --yellow: #FFD900;
+  --yellow-hover: #EBC700;
+  --white: #FFFFFF;
+  --dark: #101014;
+  --surface: #F8F9FC;
+  --border: #E2E6F0;
+  --muted: #4E5568;
+
+  --hero-gradient: linear-gradient(
+    115deg,
+    #F00016,
+    #C00072,
+    #650080,
+    #102D91
+  );
+
+  --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    color: var(--dark);
+    background-color: var(--surface);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+    letter-spacing: -0.02em;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--yellow);
+    outline-offset: 2px;
+  }
+}
+
+.bg-hero-gradient {
+  background: var(--hero-gradient);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

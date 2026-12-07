@@ -1,0 +1,8 @@
+{
+  "name": "REBEL Spoken English",
+  "description": "Official educational website for REBEL Spoken English — explore spoken English courses, communication skills, live classes, study materials, authored books, and WhatsApp admissions enquiry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
